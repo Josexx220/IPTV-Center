@@ -1,0 +1,4 @@
+iptvcenter
+*.o
+*.log
+*.tar.gz
